@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapitel 5: Supply Chain Information Management</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">Supply Chain &amp; Marketing<small>E-Learning zur Lehrveranstaltung</small></a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
+      <a href="index.html">Start</a>
+      <a href="unternehmen.html">Fallunternehmen</a>
+      <a href="kapitel-1.html">Kap. 1</a>
+      <a href="kapitel-2.html">Kap. 2</a>
+      <a href="kapitel-3.html">Kap. 3</a>
+      <a href="kapitel-4.html">Kap. 4</a>
+      <a href="kapitel-5.html" aria-current="page">Kap. 5</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <p class="eyebrow">Kapitel 5 · Gruppenarbeit · ca. 45 Minuten</p>
+    <h1>Supply Chain Information Management</h1>
+    <p class="lead">Feldkraut investiert in neue Systeme und eine KI-gestützte Prognose. Ihre Gruppe legt fest, was das Marketing davon braucht und was es selbst beitragen muss. Zum Abschluss blicken Sie auf den gesamten Weg mit Feldkraut zurück.</p>
+  </div>
+
+  <nav class="toc" aria-label="Inhalt dieser Seite">
+    <strong>Ablauf</strong>
+    <ol>
+      <li><a href="#bisher">Was bisher geschah</a></li>
+      <li><a href="#ziele">Worum es geht</a></li>
+      <li><a href="#recap">Das Wichtigste aus der Vorlesung</a> <span class="muted small">(zum Nachschlagen)</span></li>
+      <li><a href="#fall">Die Ausgangssituation</a></li>
+      <li><a href="#material">Daten und Fakten</a></li>
+      <li><a href="#auftrag">Arbeitsauftrag</a></li>
+      <li><a href="#praesentation">Ihre Präsentation</a></li>
+    </ol>
+  </nav>
+
+  <section id="bisher">
+    <h2>1. Was bisher geschah</h2>
+    <p>Im Jänner 2028 hat Ihre Gruppe den Glassplitter-Fall und die Standards bearbeitet (<a href="kapitel-4.html">Kapitel 4</a>). So ging es weiter:</p>
+    <ul>
+      <li>Feldkraut hat die betroffenen Flaschen gezielt aus dem Handel genommen. Bei Kette B war das in einem Tag erledigt. Beim Großhändler 2 dauerte es drei Tage, bis klar war, welche Gastrobetriebe betroffen waren.</li>
+      <li>Seit April 2028 laufen Bestellungen, Lieferavis und Rechnungen mit Kette A vollständig per EDI. Alle Paletten haben SSCC-Etiketten.</li>
+      <li>Der QR-Code kommt nur auf die Erntefrisch-Edition. Die regulären Limonaden zeigen eine Karte aller Partnerhöfe.</li>
+      <li>Feldkraut hat beschlossen, ein Umweltmanagement nach ISO 14001 aufzubauen. Auf „klimaneutral“ wird verzichtet.</li>
+    </ul>
+    <div class="box amber"><b>Vergleichen Sie kurz:</b> Deckt sich das mit Ihren Empfehlungen aus Kapitel 4?</div>
+  </section>
+
+  <section id="ziele">
+    <h2>2. Worum es geht</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Nach dieser Gruppenarbeit können Sie …</h3>
+        <ul>
+          <li>Informationsflüsse und Datensilos in einem Unternehmen erkennen,</li>
+          <li>Anforderungen des Marketings an ERP, Data Warehouse und BI formulieren,</li>
+          <li>ein gemeinsames Kennzahlen-Dashboard für Marketing und SCM entwerfen,</li>
+          <li>Nutzen und Voraussetzungen von KI im SCM aus Marketingsicht beurteilen.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bezug zur Vorlesung</h3>
+        <p>Diese Gruppenarbeit <b>ergänzt</b> die Gruppenarbeit „KI im SCM“ aus der Vorlesung. Dort entwickeln Sie einen Validierungsprompt und reflektieren die Antwort eines KI-Systems. Hier bewerten Sie ein konkretes KI-Angebot für Feldkraut. Ihren Prompt aus der Vorlesung können Sie in Schritt 3 gerne als Werkzeug einsetzen.</p>
+        <p>Rollen wie gewohnt: <b>Moderation</b>, <b>Zeit</b>, <b>Folien</b>, <b>Präsentation</b>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recap">
+    <h2>3. Das Wichtigste aus der Vorlesung</h2>
+
+    <details>
+      <summary>Aufgaben und Ziele des SCIM</summary>
+      <ul>
+        <li>Effektivität und Effizienz entlang der Supply Chain steigern.</li>
+        <li>Unternehmensübergreifende Informationsflüsse optimieren und sicherstellen.</li>
+        <li>Reaktionsfähigkeit steigern und gleichzeitig Kosten senken.</li>
+        <li><b>Die richtige Information, zur richtigen Zeit, für den richtigen User, in der richtigen Form.</b></li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Data Warehouse und Business Intelligence</summary>
+      <p>Ein Data Warehouse ist eine zentrale, meist unternehmensweite Datenbank. Es ist das Fundament für Business Intelligence (BI), also für Dashboards und Reports, und liefert die Grundlage für strategische Managemententscheidungen. Frage aus der Vorlesung: Was hat das Marketing davon?</p>
+      <p class="small muted">Vgl. Werner (2020), S. 260–265.</p>
+    </details>
+
+    <details>
+      <summary>ERP als Drehscheibe</summary>
+      <p>ERP ist eine integrierte Softwarelösung, die die wesentlichen Prozesse eines Unternehmens verknüpft. Es bricht Silos auf und ermöglicht einen transparenten Informationsfluss in Echtzeit.</p>
+      <ul>
+        <li><b>Aufgaben und Ziele:</b> Datenzentralisierung, Prozessautomatisierung, Ressourcenoptimierung, Echtzeitdaten und Transparenz.</li>
+        <li><b>Typische Module:</b> Finanzwesen/Controlling, Einkauf, Produktion, Logistik, Vertrieb, Marketing, Personalwesen.</li>
+        <li><b>Betriebsmodelle:</b> Cloud-ERP (SaaS), On-Premise, Hybrid.</li>
+      </ul>
+      <p class="small muted">Vgl. Goudz &amp; Erdogan (2024), S. 96.</p>
+    </details>
+
+    <details>
+      <summary>Nutzenpotenziale und Herausforderungen</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Nutzenpotenziale</th><th>Herausforderungen</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Unternehmensübergreifende Wertschöpfung, höhere Wettbewerbsfähigkeit, bessere Entscheidungen durch bessere Datenbasis, Innovationsfähigkeit, kürzere Time-to-Market, Kostensenkung.</td>
+              <td>Innerbetriebliche Informationsintegration, Datenqualität entlang der Supply Chain, unternehmensübergreifende Integration von Systemen und Prozessen, Transparenz, Umsetzung von Standards.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">Vgl. Werner (2020), S. 250–255.</p>
+    </details>
+
+    <details>
+      <summary>KI im SCM</summary>
+      <p><b>Leistungsbestandteile:</b> neuronale Netze, maschinelles Lernen, Deep Learning.</p>
+      <p><b>Potenzialbereiche im SCM:</b> Beschaffung und Lieferantenmanagement, Lagerwirtschaft, Planung, Forecasting und Bestandsmanagement, Analyse und laufende Weiterentwicklung.</p>
+      <p class="small muted">Vgl. Goudz &amp; Erdogan (2024), S. 12–15.</p>
+    </details>
+  </section>
+
+  <section id="fall">
+    <h2>4. Die Ausgangssituation</h2>
+    <p>Es ist Mai 2028. Martina Pichler hat ein Digitalisierungsprojekt gestartet und schreibt an alle Bereichsleitungen:</p>
+
+    <article class="memo">
+      <div class="memo-head">
+        <div><b>Von:</b> Martina Pichler, Geschäftsführung</div>
+        <div><b>An:</b> Alle Bereichsleitungen</div>
+        <div><b>Betreff:</b> Projekt „Feldkraut digital 2029“ – Anforderungen bis Ende Juni</div>
+      </div>
+      <p>Liebe Kolleginnen und Kollegen,</p>
+      <p>wir investieren bis Ende 2029 rund <b>1,2 Mio. €</b> in drei Bausteine:</p>
+      <ol>
+        <li>ein neues Cloud-ERP, das unser System von 2014 ablöst,</li>
+        <li>ein Data Warehouse mit Dashboards für alle Bereiche,</li>
+        <li>eine KI-gestützte Absatzprognose für Limonaden und Saisonartikel.</li>
+      </ol>
+      <p>Die letzten zwei Jahre haben gezeigt: Unsere größten Probleme entstehen dort, wo Informationen zu spät, unvollständig oder beim Falschen ankommen. Jeder Bereich formuliert bitte bis Ende Juni seine Anforderungen. Vom Marketing erwarte ich außerdem eine klare Aussage, was ihr selbst beitragt, damit das funktioniert.</p>
+      <p>Danke<br>Martina</p>
+    </article>
+  </section>
+
+  <section id="material">
+    <h2>5. Daten und Fakten</h2>
+
+    <h3>A · Systemlandschaft heute</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>System oder Datenquelle</th><th>Inhalt</th><th>Wer nutzt es?</th></tr></thead>
+        <tbody>
+          <tr><td>ERP (2014, eigene Server)</td><td>Einkauf, Produktion, Bestände, Aufträge, Rechnungen</td><td>Supply Chain, Vertrieb, Finanzen</td></tr>
+          <tr><td>Onlineshop-Plattform</td><td>Bestellungen, Kundendaten, Bewertungen</td><td>Marketing</td></tr>
+          <tr><td>Social-Media-Tool</td><td>Reichweite, Interaktionen, Kampagnenergebnisse</td><td>Marketing</td></tr>
+          <tr><td>Excel-Datei „Absatzplan“</td><td>Monatliche Absatz- und Produktionsplanung</td><td>Planungsrunde, wird von Thomas Gruber gepflegt</td></tr>
+          <tr><td>Abverkaufsdaten Kette A</td><td>Wöchentliche Abverkäufe je Filiale</td><td>Kommen als CSV-Datei per E-Mail an Elif Yıldız</td></tr>
+          <tr><td>Kampagnenkalender</td><td>Aktionen, Launches, Influencer-Kooperationen</td><td>PowerPoint-Datei im Marketing, unregelmäßig aktualisiert</td></tr>
+          <tr><td>Fulfillment-Dienstleister</td><td>Versandstatus, Zustellzeiten, Glasbruch</td><td>Webportal, Zugang hat nur die Logistik</td></tr>
+          <tr><td>Wetterdaten</td><td>–</td><td>Werden nicht genutzt</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>B · Typische Situationen aus den letzten zwei Jahren</h3>
+    <ul>
+      <li>Die Holunder-Edition 2026 wurde mit Social-Media-Daten geplant, ohne Abverkaufsdaten aus dem Handel.</li>
+      <li>Thomas Gruber erfuhr von Aktionen, „wenn die Flyer gedruckt sind“.</li>
+      <li>Das Marketing wusste in der Glühmost-Saison 2026 nicht, dass der Bestand zur Neige ging, und bewarb ihn weiter.</li>
+      <li>Kampagnen-Erfolge werden in Reichweite gemessen, Lieferfähigkeit und Perfect Order Rate sieht das Marketing nicht.</li>
+    </ul>
+
+    <h3>C · Angebot für die KI-Prognose</h3>
+    <div class="card">
+      <p><b>Versprechen des Anbieters:</b> Der Prognosefehler für Feldkraut Limo sinkt von ±22 % auf etwa ±12 %, für Saisonartikel von ±45 % auf etwa ±25 %. Das Modell verbindet Abverkaufsdaten, Wetterprognosen, Feiertage, Social-Media-Signale und den Kampagnenkalender.</p>
+      <p><b>Voraussetzungen laut Anbieter:</b> mindestens drei Jahre saubere Absatzhistorie je Artikel, ein strukturierter Kampagnenkalender mit Datum, Kanal, Rabatthöhe und erwarteter Wirkung, Abverkaufsdaten mindestens der zwei größten Handelspartner.</p>
+      <p><b>Kosten:</b> 85.000 € Einführung, 3.000 € pro Monat.</p>
+      <p class="small muted">Zur Einordnung: 2026 wurden 180.000 € bei der Holunder-Edition abgeschrieben, 2027 kam eine Vertragsstrafe von 23.000 € bei Kette B dazu, und im Sommer 2027 lagen 70.000 überschüssige Glasflaschen im Lager.</p>
+    </div>
+  </section>
+
+  <section id="auftrag">
+    <h2>6. Arbeitsauftrag</h2>
+    <p>Die Zeitangaben sind Richtwerte und ergeben zusammen etwa 45 Minuten.</p>
+
+    <div class="step">
+      <div class="step-head"><h3>Zum Start · Rückblick und Fall lesen</h3><span class="step-time">ca. 5 Min.</span></div>
+      <div class="step-body">
+        <p>Lesen Sie „Was bisher geschah“, die Nachricht und die Daten A bis C. Teilen Sie die Datenblöcke auf und halten Sie den Vergleich mit Kapitel 4 fest.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><h3>Schritt 1 · Informationsflüsse und Silos</h3><span class="step-time">ca. 8 Min.</span></div>
+      <div class="step-body">
+        <ol>
+          <li>Wählen Sie drei typische Marketingentscheidungen bei Feldkraut, z. B. eine Aktion planen, die Menge einer Saisonedition festlegen oder ein Lieferversprechen im Onlineshop formulieren.</li>
+          <li>Prüfen Sie für jede Entscheidung: Welche Information braucht das Marketing? Wo liegt sie heute (Daten A)? Kommt sie zur richtigen Zeit, beim richtigen User, in der richtigen Form an?</li>
+          <li>Wo sehen Sie die größten Silos? Nutzen Sie die Situationen aus Daten B als Belege.</li>
+        </ol>
+        <div class="result"><b>Ergebnis:</b> Drei Entscheidungen mit Informationsbedarf, heutiger Quelle und Lücke (→ Folie 1).</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><h3>Schritt 2 · Ein gemeinsames Dashboard für Marketing und SCM</h3><span class="step-time">ca. 10 Min.</span></div>
+      <div class="step-body">
+        <ol>
+          <li>Entwerfen Sie ein Dashboard, auf das Marketing und Supply Chain gemeinsam schauen. Wählen Sie <b>5 bis 6 Kennzahlen</b>, je mindestens zwei aus Marketing- und aus SCM-Sicht.</li>
+          <li>Geben Sie für jede Kennzahl an: Datenquelle, Aktualisierung (täglich, wöchentlich, monatlich) und wer handelt, wenn der Wert kritisch wird.</li>
+          <li>Skizzieren Sie das Dashboard grob. Es muss nicht schön sein, aber verständlich.</li>
+        </ol>
+        <div class="result"><b>Ergebnis:</b> Dashboard-Skizze mit Kennzahlen, Quellen, Rhythmus und Verantwortung (→ Folie 2).</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><h3>Schritt 3 · Das KI-Angebot bewerten</h3><span class="step-time">ca. 10 Min.</span></div>
+      <div class="step-body">
+        <ol>
+          <li>Welchen Nutzen hätte die KI-Prognose für das Marketing und für Feldkraut insgesamt? Stellen Sie die Kosten den Schäden der letzten zwei Jahre gegenüber.</li>
+          <li>Welche Voraussetzungen kann Feldkraut heute erfüllen, welche nicht? Welche davon liegen in der Verantwortung des Marketings?</li>
+          <li>Formulieren Sie drei kritische Fragen an den Anbieter, bevor unterschrieben wird.</li>
+        </ol>
+        <p class="small muted">Tipp: Nutzen Sie Ihren Validierungsprompt aus der Vorlesung, um Ihre Einschätzung von einem KI-System kritisch prüfen zu lassen. Dokumentieren Sie, was Sie davon übernehmen und was nicht.</p>
+        <div class="result"><b>Ergebnis:</b> Bewertung mit Nutzen, Voraussetzungen, Beitrag des Marketings und drei Fragen (→ Folie 3).</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><h3>Schritt 4 · Rückblick auf die Reise mit Feldkraut</h3><span class="step-time">ca. 5 Min.</span></div>
+      <div class="step-body">
+        <ol>
+          <li>Schauen Sie auf Ihre Folien aus allen Kapiteln. Welche Spielregel aus Kapitel 1 gilt immer noch? Was würden Sie heute anders empfehlen?</li>
+          <li>Formulieren Sie die <b>drei wichtigsten Erkenntnisse</b> für Ihre künftige Arbeit als Marketingmanager:in: Was leistet SCM für Sie, und was brauchen Sie aus der Supply Chain?</li>
+        </ol>
+        <div class="result"><b>Ergebnis:</b> Drei Erkenntnisse für Ihre Rolle (→ Folie 4).</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><h3>Schritt 5 · Präsentation erstellen</h3><span class="step-time">ca. 7 Min.</span></div>
+      <div class="step-body">
+        <p>Fassen Sie Ihre Ergebnisse auf 3–5 Folien zusammen und laden Sie sie auf Teams hoch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="praesentation">
+    <h2>7. Ihre Präsentation</h2>
+    <p>Sie präsentieren die Anforderungen des Marketings im Projektteam „Feldkraut digital 2029“, ca. <b>5 Minuten</b>.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Folie</th><th>Inhalt</th></tr></thead>
+        <tbody>
+          <tr><td><b>1</b></td><td><b>Wo heute Informationen fehlen:</b> drei Entscheidungen, Quellen, Lücken.</td></tr>
+          <tr><td><b>2</b></td><td><b>Unser gemeinsames Dashboard:</b> Kennzahlen, Quellen, Rhythmus, Verantwortung.</td></tr>
+          <tr><td><b>3</b></td><td><b>KI-Prognose:</b> Bewertung, Beitrag des Marketings, Fragen an den Anbieter.</td></tr>
+          <tr><td><b>4</b></td><td><b>Drei Erkenntnisse</b> für die Arbeit als Marketingmanager:in.</td></tr>
+          <tr><td><b>5</b> <span class="small muted">(optional)</span></td><td><b>Learnings aus dem Validierungsprompt.</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Für die Diskussion im Plenum</h3>
+    <ul>
+      <li>Welche Kennzahl taucht in fast allen Dashboards auf, und welche nur bei einer Gruppe?</li>
+      <li>Wie hat sich Ihr Bild vom Zusammenspiel zwischen Marketing und SCM seit Kapitel 1 verändert?</li>
+    </ul>
+  </section>
+
+  <div class="pager">
+    <a class="btn secondary" href="kapitel-4.html">← Kapitel 4</a>
+    <a class="btn secondary" href="index.html">Zur Kapitelübersicht</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    Supply Chain &amp; Marketing · FHWN Campus Wieselburg · Produktmarketing &amp; Projektmanagement · Fallunternehmen fiktiv.<br>
+    Quellen: Werner, H. (2020): Supply Chain Management, 7. Aufl., Springer Gabler · Goudz, A. &amp; Erdogan, S. (2024): Künstliche Intelligenz im Supply Chain Management, Springer Vieweg.
+  </div>
+</footer>
+
+</body>
+</html>
