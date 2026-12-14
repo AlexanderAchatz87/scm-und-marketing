@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Build SCORM package
+        run: python3 scorm/build.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
